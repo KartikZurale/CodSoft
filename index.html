@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Sample Home Page - Static Preview</title>
+	<style>
+		:root{--max:1100px;--gap:24px}
+		*{box-sizing:border-box}
+		body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;color:#111;line-height:1.6}
+		a{color:#0a7cff;text-decoration:none}
+		.hero{position:relative;min-height:60vh;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(#0006,#0006),url('https://picsum.photos/seed/hero/1600/900') center/cover no-repeat}
+		.hero h1{font-size:clamp(28px,5vw,56px);margin:0 16px}
+		.hero p{font-size:clamp(16px,2.4vw,22px);opacity:.95;margin:12px 16px 0}
+		.btns{display:flex;justify-content:center;gap:12px;margin:18px 0}
+		.btn{background:#fff;color:#111;padding:10px 16px;border-radius:6px;font-weight:600}
+		.section{max-width:var(--max);margin:40px auto;padding:0 16px}
+		.columns{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+		.columns img{width:100%;height:auto;border-radius:8px}
+		@media(min-width:800px){.columns{grid-template-columns:1fr 1fr}}
+		.grid3{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+		@media(min-width:800px){.grid3{grid-template-columns:repeat(3,1fr)}}
+		.cta{background:#000;color:#fff;padding:32px 16px;text-align:center}
+		.cta .btn{background:#fff}
+	</style>
+</head>
+<body>
+	<header class="hero">
+		<div>
+			<h1>Welcome to Our Sample Home Page</h1>
+			<p>A clean, responsive layout that looks great on mobile and desktop.</p>
+			<div class="btns">
+				<a class="btn" href="#features">Explore Features</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="section columns">
+			<img src="https://picsum.photos/seed/left/800/600" alt="Responsive Image Left" />
+			<div>
+				<h2 id="features">Responsive by Default</h2>
+				<p>This layout uses modern blocks that adapt to any screen size. The columns stack on small screens, images resize fluidly, and typography scales for readability.</p>
+				<ul>
+					<li>Mobile-first design</li>
+					<li>Accessible color contrast</li>
+					<li>Flexible grid and spacing</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="section grid3">
+			<div>
+				<h3>Feature One</h3>
+				<p>Leverages native blocks for a no-plugin, fast experience.</p>
+			</div>
+			<div>
+				<h3>Feature Two</h3>
+				<p>Uses semantic HTML and supports dark and light themes.</p>
+			</div>
+			<div>
+				<h3>Feature Three</h3>
+				<p>Images are external placeholders to keep the repo light.</p>
+			</div>
+		</section>
+
+		<section class="cta">
+			<h3>Ready to get started?</h3>
+			<p>
+				<a class="btn" href="#">Contact Us</a>
+			</p>
+		</section>
+	</main>
+</body>
+</html>
